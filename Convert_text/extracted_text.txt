@@ -1,0 +1,79 @@
+
+
+========== Page 1 ==========
+
+Divyesh Parmar
+ (+91)9328487662    |    divyeshparmar112001@gmail.com   |    divyeshparmar26
+ CodeChef : goku_261  |  
+ Leetcode : divyesh_parmar  |   Github : divyesh2611
+Education
+Dharmsinh Desai University
+Nadiad, IN
+B.TECH Computer Engineering | CPI : 7.43/10
+07/2019 ‑ 05/2023
+Shree Taxashila Vidhyalaya
+Junagadh, IN
+HSC(Science) | GSEB Board: 88.33% | ACPC rank : 729
+06/2017 - 04/2019
+Work Experince
+Hexagon Infosoft Solutions Pvt. Ltd.
+Ahmedabad, IN
+Software Engineer [ Nodejs, Expressjs, ReactJs, Database, Mysql, Mongodb, Javascript ]
+08/2023 - Present
+Developed and maintained backend services for multiple e-commerce projects using Node.js, ensuring robust and scalable architecture.
+Designed and implemented RESTful APIs for various applications, optimizing performance and ensuring seamless integration with front-end
+systems.
+Managed MySQL databases, performing complex queries and optimizing database performance to support high-traffic e-commerce
+platforms.
+Collaborated with cross-functional teams, including front-end developers and product managers, to deliver comprehensive solutions aligned
+with business requirements
+Strong debugging and implementation skills, actively resolving incidents and addressing numerous bugs and issues to ensure seamless
+system functionality.
+Rapidops Inc.
+Ahmedabad, IN
+Software Engineer Intern [ Nodejs, Expressjs, ReactJs, Database, Mysql, Mongodb, Kafka ]
+01/2023 - 07/2023
+Collaborated with a team of developers to build an email client project using Node.js, CockroachDB, and Kafka message queue.
+Gained hands-on experience in JavaScript, Node.js, React.js, CockroachDB, SolrDB, and Kafka.
+Participated in daily stand-up meetings and provided progress updates to the team.
+Conducted code reviews and debugging sessions, improving code quality and reducing technical debt across multiple projects.
+Project
+Email Client [Reactjs, Nodejs, Expressjs, Mongodb, TailwindCss]
+07/2024 - 11/2024
+Designed and developed an advanced email client for sending and managing emails, tailored for business needs.
+Enabled users to create, save, and reuse email templates, streamlining repetitive communication tasks.
+Integrated campaign management tools to send bulk emails efficiently and effectively track results.
+Provided detailed analytics to monitor email opens, including recipient activity and open frequency.
+Delivered insights for marketing and communication strategies through performance tracking features.
+Attendance Management App [Nodejs, Expressjs, Mysql, Bootstrap]
+04/2024 - 06/2024
+Developed an Attendance Management system featuring APIs for seamless mobile app integration and a user-friendly admin panel.
+Enabled real-time tracking of employee attendance with automated clock-out, capturing essential data like selfies and coordinates.
+Designed the admin panel to efficiently display attendance data, monitor activity, and generate reports for salary processing.
+Guard Petrolling System [Nodejs, Expressjs, ReactJs, Mysql, Flutter]
+11/2023 - 03/2024
+The Guard Patrolling System enables guards to track assigned locations and update patrol status through a mobile app.
+Receiving notifications to start patrols on time,scanning QR codes upon completing each location, and submitting reports.
+Admins oversee assignments and monitor activities via a centralized panel for efficient security management.
+Skills
+Programming
+Javascript, Typescript, HTML5, CSS, Bootstrap, SQL, C, C++, Python
+Technologies
+NodeJs, ExpressJs, ReactJs, Django, Tailwind, Mysql, PostGreSql, MongoDB, CockroachDB, Kafka MQ, Docker
+Tools
+Git/Github, Visual Studio Code, Linux, Postman, FileZila
+Achievements
+1627 (3 star)
+CodeChef Highest Rating
+2022
+79th/4k+
+CodeChef January Cook-Off 2022 Div-2
+2022
+100th/2k+
+CodeChef Starters 41 Div 2
+2022
+149th/4k+
+CodeChef February Lunchtime 2022 Div-2
+2022
+Solved 500+ DSA problems and participated in various programming contest.
+2024

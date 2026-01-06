@@ -1,0 +1,55 @@
+
+
+========== Page 1 ==========
+
+Billing Address
+Garrett Lyons
+49 Gleann Rua
+Ballygarvan
+Cork
+T12 CYN8
+Shipping Address
+Garrett Lyons
+49 Gleann Rua
+Ballygarvan
+Cork
+T12 CYN8
+SKU: 112A
+Invoice
+Order Number
+ 19211
+Order Date
+ 17/11/2025
+Payment Method
+ Visa debit card
+Email
+ garrett.lyons@live.ie
+Telephone
+ 0877992470
+Delivery-Date
+ Douglas christmas collection
+Delivery-Time
+ Dec 23-24
+Product
+Price
+Quantity
+Total
+CHRISTMAS Free Range Bronze Turkey
+Weight:10-12lb - 4 adults 3 kids
+Preparation:Left Whole
+€99.00
+1
+€99.00
+Subtotal
+€99.00
+Shipping
+Douglas Dec 23-24
+Christmas COLLECTION
+ONLY
+Total
+1
+€99.00
+11/18/25, 6:23 PM
+Invoice
+https://bresnans.ie/wp-admin/post.php?post=19211&action=edit
+1/1

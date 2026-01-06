@@ -1,0 +1,5 @@
+train: C:\Users\Admin\Desktop\A_Maulik\Pistol_Knife_Detection\train\images
+val: C:\Users\Admin\Desktop\A_Maulik\Pistol_Knife_Detection\val\images
+
+nc: 3
+names: ['knife', 'pistol', 'tank']
